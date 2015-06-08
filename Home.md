@@ -1,3 +1,5 @@
+This page will host a tutorial on how to submit to astroDJC. It's currently still in development, and will soon be filled with screenshots. 
+
 ## How to suggest a post to astroDJC from your browser
 
 * First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account. They're free and take 30 seconds to make.
