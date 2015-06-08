@@ -1,18 +1,28 @@
-## How to make a post from your browser
+## How to suggest a post to astroDJC from your browser
 
-* First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account.
+* First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account. They're free and take 30 seconds to make.
 
-* To edit the template file and enter your suggested post, click on the template file `post_template.md` from the [main repository](https://github.com/astroDJC/suggestedposts). That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML.
+* There is a template post for you to edit and fill with your content. To edit it, click on the template file `post_template.md` in the [main repository](https://github.com/astroDJC/suggestedposts). That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML.
 
-* Then click the pencil icon in the upper right corner of the source code to edit the `post_template.md` file.
+* Then click the pencil icon in the upper-right corner of the source code to edit the `post_template.md` file.
 
-* Make changes to the `post_template.md` file! You can preview your changes by clicking the `Preview changes` button towards the top left of the screen.
+* Make changes to the `post_template.md` file! You can preview your changes to see what the post will look like by clicking the `Preview changes` tab towards the top left of the screen.
 
-* In the upper-left you should change the name of the document from `post_template.md` to a your name and the date, with no spaces. For example, if I was to make a post at the time of writing this tutorial (June 8, 2015), I would change the name to `morris20150608.md`.
+* **Don't forget:** In the upper-left you should change the name of the document from `post_template.md` to a your name and the date, with no spaces. For example, if I was to make a post at the time of writing this tutorial (June 8, 2015), I would change the name to `morris20150608.md`. If you've done multiple posts today, add letters after the date, i.e. `morris20150608b.md`, `morris20150608c.md`.
 
-* Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click green "Propose File Change" button. This will save your updated version of the file in a [fork](https://guides.github.com/activities/forking/), without sending your changes to the astroDJC/suggestedposts repository (but you don't need to worry about these details if you don't want to).
+* Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click the green `Propose File Change` button. This will save your updated version of the file in a place associated with your GitHub account, but it won't yet let us know that you're ready for us to look at your suggested post. For those who are comfortable with Git-language, this will give you a [fork](https://guides.github.com/activities/forking/) of the `suggestedposts` repository.
 
-* Then to send us a [Pull Request](https://guides.github.com/activities/forking/#making-a-pull-request), which let's us see your suggested post, click the green Pull Request button near the top left of the page. You can leave notes about the changes you made in the comment box at the bottom of the page. Click the green `Create Pull Request` and you're done!
+* Then to send us your suggested post, click the green `Pull Request` button near the top left of the page. On the new page you're brought to, you can leave notes about the changes you made in the comment box at the bottom of the page. Once you're ready, click the green `Create Pull Request` button and you're done!
+
+* We'll review the content of the suggested post and collaborate on preparing it for the blog, before posting it. Responses to your pull request should send you email notifications. 
+
+## Need help?
+
+If you're ready to submit some content but have trouble doing any of the above steps, there are a bunch of ways to move forward, including: 
+
+* Go to our [Issues](https://github.com/astroDJC/suggestedposts/issues) page and create a New Issue describing the problem.
+* Email Brett at bmmorris at uw.edu
+* Tweet at [Brett](https://twitter.com/brettmor).
 
 ## How to stay involved
 
