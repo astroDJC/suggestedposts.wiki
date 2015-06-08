@@ -6,7 +6,7 @@ This page will host a tutorial on how to submit to astroDJC. It's currently stil
 
 * [Create a new file in the merged_posts directory](https://github.com/astroIJC/suggestedposts/new/master/merged_posts), paste in template and fill with your content
 
-* Click the green buttons: first `Propose New File`, then `Create Pull Request`, then add comments and again click `Create pull requests`.
+* Click the green buttons: first `Propose New File`, then `Create Pull Request`, then add comments and again click `Create Pull Request`.
 
 * Wahoo!
 
