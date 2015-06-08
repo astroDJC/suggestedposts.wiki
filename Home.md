@@ -12,7 +12,7 @@
 
 * Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click green "Propose File Change" button. This will save your updated version of the file in a [fork](https://guides.github.com/activities/forking/), without sending your changes to the astroDJC/suggestedposts repository (but you don't need to worry about these details if you don't want to).
 
-* Then to send us a [Pull Request](https://guides.github.com/activities/forking/#making-a-pull-request), which let's us see your suggested post and make suggestions on how to improve it, click the green Pull Request button near the top left of the page. You can leave notes about the changes you made in the comment box at the bottom of the page. Click the green `Create Pull Request` and you're done!
+* Then to send us a [Pull Request](https://guides.github.com/activities/forking/#making-a-pull-request), which let's us see your suggested post, click the green Pull Request button near the top left of the page. You can leave notes about the changes you made in the comment box at the bottom of the page. Click the green `Create Pull Request` and you're done!
 
 ## How to stay involved
 
