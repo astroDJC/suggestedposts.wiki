@@ -1,0 +1,1 @@
+To install pandoc, go [here](http://www.texts.io/support/0003/)
