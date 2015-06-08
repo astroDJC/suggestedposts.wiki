@@ -2,7 +2,7 @@
 
 * First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account.
 
-* To edit the template file and enter your suggested post, click on the template file name above, called `post_template.md`. That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML.
+* To edit the template file and enter your suggested post, click on the template file `post_template.md` from the [main repository](https://github.com/astroDJC/suggestedposts). That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML.
 
 * Then click the pencil icon in the upper right corner of the source code to edit the `post_template.md` file.
 
