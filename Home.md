@@ -20,7 +20,7 @@ This page will host a tutorial on how to submit to astroDJC. It's currently stil
 
 * Make changes to the `post_template.md` file and fill it with your content! You can preview your changes to see what the post will look like by clicking the `Preview changes` tab towards the top left of the screen.
 
-* **Don't forget:**  At the top of the file you should name of the document. For now, the format will be your name and the date, with no spaces. For example, if I was to make a post at the time of writing this tutorial (June 8, 2015), I would name my file `morris20150608.md`. If you've done multiple posts today, add letters after the date, i.e. `morris20150608b.md`, `morris20150608c.md`.
+* At the top of the file you must name of the document. For now, the format will be your name and the date, with no spaces. For example, if I was to make a post at the time of writing this tutorial (June 8, 2015), I would name my file `morris20150608.md`. If you've done multiple posts today, add letters after the date, i.e. `morris20150608b.md`, `morris20150608c.md`.
 
 * Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click the green `Propose File Change` button. This will save your updated version of the file in a place associated with your GitHub account, but it won't yet let us know that you're ready for us to look at your suggested post. For those who are comfortable with Git-language, this will give you a [fork](https://guides.github.com/activities/forking/) of the `suggestedposts` repository.
 
