@@ -1,4 +1,4 @@
-## How to make a post
+## How to make a post from your browser
 
 * First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account.
 
