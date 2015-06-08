@@ -1,6 +1,16 @@
 This page will host a tutorial on how to submit to astroDJC. It's currently still in development, and will soon be filled with screenshots. 
 
-## How to suggest a post to astroDJC from your browser
+## How to suggest a post to astroDJC from your browser (the terse version)
+
+* Copy the post template at [`post_template.md`](https://raw.githubusercontent.com/astroIJC/suggestedposts/master/merged_posts/post_template.md)
+
+* [Create a new file in the merged_posts directory](https://github.com/astroIJC/suggestedposts/new/master/merged_posts), paste in template and fill with your content
+
+* Click the green buttons: first `Propose New File`, then `Create Pull Request`, then add comments and again click `Create pull requests`.
+
+* Wahoo!
+
+## How to suggest a post to astroDJC from your browser (the descriptive version)
 
 * First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account. They're free and take 30 seconds to make.
 
