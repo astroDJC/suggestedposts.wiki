@@ -14,7 +14,7 @@ This page will host a tutorial on how to submit to astroDJC. It's currently stil
 
 * First, [create](https://github.com/join) or [sign in](https://github.com/login) to your GitHub account. They're free and take 30 seconds to make.
 
-* There is a template post for you to edit and fill with your content. To edit it, click into the `merged_posts` directory in the [suggestedposts repository](https://github.com/astroDJC/suggestedposts), and click on on the template file `post_template.md`. That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML. Click "Raw" in the upper right corner of the page, and copy and paste the template text.
+* There is a template post for you to edit and fill with your content. To edit it, click into the `merged_posts` directory in the [suggestedposts repository](https://github.com/astroDJC/suggestedposts), and click on the template file `post_template.md`. That's the source for the template written in a styling language called [markdown](https://guides.github.com/features/mastering-markdown/) which makes it easy for you to embed links, make bullets, etc, without knowing HTML. Click "Raw" in the upper right corner of the page, and copy and paste the template text.
 
 * Go back to the [`merged_posts`](https://github.com/astroIJC/suggestedposts/tree/master/merged_posts) directory, and click the plus `+` icon above the blue bar, next to `suggestedposts/merged_posts/+`. This will enable you to make a new file, which you should paste the contents of `post_template.md` into.
 
