@@ -1,6 +1,6 @@
 ### What is Diversity Journal Club?
 
-Diversity Journal Club (DJC) is a series of presentations by students, faculty and staff at academic institutions on inclusion and diversity in astronomy (or physics or other STEM fields). As scientists, our expertise in searching research literature rarely gets applied outside of our fields, but there is a broad body of literature on the strengths and faults of the community of scientists which we should learn from. 
+Diversity Journal Club (DJC) is a series of presentations by students, faculty and staff at academic institutions on inclusion and diversity in astronomy (or physics or other STEM fields). As scientists, our expertise in searching research literature rarely gets applied outside of our fields, but there is a broad body of literature on the strengths and faults of the community of scientists which we should learn from. DJC is an effort to rigorously investigate, discuss and understand the broad body of literature on the state and evolution of the experiences of under-represented minorities in our community.
 
 ### What is astroDJC?
 
