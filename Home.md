@@ -26,7 +26,7 @@ This page will host a tutorial on how to submit to astroDJC. It's currently stil
 
 ![Edit contents](http://staff.washington.edu/bmmorris/images/astroDJC_tutorial/newpost.png)
 
-* Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click the green `Propose File Change` button. This will save your updated version of the file in a place associated with your GitHub account, but it won't yet let us know that you're ready for us to look at your suggested post. For those who are comfortable with Git-language, this will give you a [fork](https://guides.github.com/activities/forking/) of the `suggestedposts` repository.
+* Once you have finished making changes and you like the way your post looks, scroll to the bottom of the page and click the green `Propose New File` button. This will save your updated version of the file in a place associated with your GitHub account, but it won't yet let us know that you're ready for us to look at your suggested post. For those who are comfortable with Git-language, this will give you a [fork](https://guides.github.com/activities/forking/) of the `suggestedposts` repository.
 
 * Then to send us your suggested post, click the green `Pull Request` button near the top left of the page. On the new page you're brought to, you can leave notes about the changes you made in the comment box at the bottom of the page. Once you're ready, click the green `Create Pull Request` button and you're done!
 
